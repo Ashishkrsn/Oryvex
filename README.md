@@ -1,68 +1,153 @@
-# ORYVEX — React website
+# ORYVEX — Technology & Digital Solutions
 
-React + Vite website foundation for Oryvex. Version 1.5.0 adds the “What Makes Us Different” comparison section while retaining the existing homepage sections.
+A modern, responsive website for **ORYVEX**, a technology and digital solutions brand. Built to present the company's services, communicate its value, and guide visitors through a clear path from discovery to enquiry.
 
-## Requirements
-- Node.js 20.19+ or 22.12+
+The experience combines a bold visual identity with structured content, interactive sections, and responsive layouts.
+
+---
+
+## Project Overview
+
+| Detail | Description |
+|---|---|
+| **Project** | ORYVEX |
+| **Category** | Technology & Digital Services |
+| **Project Type** | Corporate Website |
+| **Platform** | Responsive Web |
+| **Role** | UI/UX Design & Frontend Development |
+| **Status** | Ongoing Development |
+
+## Brand & Design Direction
+
+ORYVEX uses a modern technology-focused visual identity designed around clarity, confidence, and a strong digital presence.
+
+- Dark navy and black visual foundation
+- Electric-blue accent colours
+- Manrope typography
+- Transparent ORYVEX brand logo
+- Clear content hierarchy and spacious layouts
+- Responsive desktop, tablet, and mobile experiences
+
+## Website Sections
+
+The website is organized into focused sections to help visitors understand the brand and its services.
+
+- **Hero** — Introduces ORYVEX and its core positioning.
+- **About Us** — Presents the company and its approach.
+- **Services** — Helps visitors explore available services.
+- **Process** — Explains the company's working approach.
+- **What Makes Us Different** — Communicates the brand's differentiators.
+- **FAQ** — Answers common visitor questions.
+- **Testimonials** — Presents customer feedback.
+- **Final CTA & Footer** — Provides a clear next step and supporting navigation.
+
+## Key Features
+
+- Responsive navigation with mobile menu support
+- Interactive service filtering
+- FAQ accordion
+- Testimonial carousel
+- Dialog interactions
+- Smooth scrolling between sections
+- Scroll-based reveal animations
+- Button hover transitions
+- Responsive layouts across screen sizes
+- Accessibility-conscious interface patterns
+
+## Technology Stack
+
+**Frontend**
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+
+**Development**
+- Vite
+- Git
+- GitHub
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
 - npm
 
-## Run locally
+### Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd oryvex
+```
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Production build
+Open the local URL provided by Vite in your browser.
+
+### Production Build
+
 ```bash
 npm run build
+```
+
+To preview the production build locally:
+
+```bash
 npm run preview
 ```
 
-## Project structure
-```text
-oryvex-react/
-├── public/
-├── src/
-│   ├── AboutSection.jsx
-│   ├── ServicesSection.jsx
-│   ├── ProcessSection.jsx
-│   ├── DifferenceSection.jsx
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── styles.css
-├── index.html
-├── package.json
-└── README.md
-```
+The production files are generated in the `dist/` directory.
 
-The homepage contains the navigation, hero, client proof and logo strip, About Us, Services, Our Process, and What Makes Us Different sections. New sections are maintained as separate React components and mounted after the previously approved sections.
+## Design & Development Focus
 
+The project focuses on combining a distinctive technology brand identity with a practical website experience.
 
-## Homepage sections
+Key priorities include:
 
-The closing call-to-action and footer are implemented in `src/ClosingSection.jsx`; their isolated styles are appended to `src/styles.css`. Update the placeholder contact details and mailto address before publishing.
+- Clear communication of services and company positioning
+- Consistent visual language across sections
+- Intuitive navigation and content discovery
+- Responsive implementation
+- Interactive elements that support the user journey
+- Accessible and maintainable frontend patterns
 
+## Project Status
 
-## ORYVEX v1.9.3 — Brand and responsive consistency update
+ORYVEX is an actively developed website. The documented features describe the current implementation direction; production deployment, backend integrations, and external service functionality should be verified separately.
 
-- Replaced the temporary header/footer mark with the supplied transparent ORYVEX wordmark.
-- Added a matching transparent favicon.
-- Standardized site typography on Manrope.
-- Unified primary action sizing and focus-visible states.
-- Corrected navigation anchors to point to existing sections.
-- Added restrained scroll-reveal and hero entrance motion, respecting reduced-motion preferences.
-- Refined service descriptions so they describe the actual service cards.
-- Kept the approved section order and existing layouts.
+---
 
-Run locally:
+## 👨‍💻 Author
 
-```bash
-npm install
-npm run dev
-```
+**Ashish Kumar**
 
-Build:
+Product Designer & Frontend Developer
 
-```bash
-npm run build
-```
+- GitHub: [@Ashishkrsn](https://github.com/Ashishkrsn)
+
+---
+
+**Project:** ORYVEX  
+**Category:** Technology & Digital Solutions  
+**Platform:** Responsive Web Application  
+**Focus:** UI/UX Design · Brand Identity · React Development · Responsive Design
+
+Designed and developed with a focus on creating a clear, modern, and engaging digital experience.
